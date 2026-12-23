@@ -1,0 +1,76 @@
+:root{--body:"Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif;--serif:"Lora",Georgia,"Times New Roman",serif;--script:"Dancing Script","Lora",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#060d24;color:#fff;font-family:var(--body);line-height:1.5;-webkit-font-smoothing:antialiased}
+canvas#cv{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+[hidden]{display:none!important}
+button{font:600 15px/1.3 var(--body);color:#fff;cursor:pointer;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:10px 20px;transition:transform .15s,background-color .15s}
+button:hover{background:rgba(255,255,255,.16)}
+button:active{transform:scale(.95)}
+.scene{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:60px 14px;animation:fade .6s ease}
+@keyframes fade{from{opacity:0}}
+.bar{position:fixed;z-index:20;display:flex;gap:8px}
+.bar button{padding:8px 13px;font-size:13px}
+
+/* Khoá */
+.lock{width:min(440px,100%);display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px;border-radius:20px;background:rgba(7,25,45,.88);border:1px solid rgba(191,224,255,.22);text-align:center}
+.lock>img{width:100%;height:100%;min-height:220px;object-fit:cover;border-radius:13px}
+.lock h2{font:700 12px var(--serif);letter-spacing:1.5px;white-space:nowrap}
+.lock h2 span{color:#ffe7a0}
+.star{font-size:22px;color:#ffe17c;margin:5px 0}
+.lock p{font-size:14px;font-weight:600;margin-bottom:9px}
+.lock .note{margin:10px 0 0;font-size:11px!important;font-weight:400}
+.dots{display:flex;justify-content:center;gap:9px;margin-bottom:11px}
+.dots i{width:9px;height:9px;border-radius:50%;border:1px solid #cfe4ff}
+.dots i.on{background:#ffe17c;border-color:#ffe17c}
+.wrong .dots i{background:#ff667d;border-color:#ff667d}
+.wrong{animation:shake .4s}
+.pad{display:grid;grid-template-columns:repeat(3,40px);gap:7px;justify-content:center}
+.pad button{width:40px;height:40px;padding:0;font-size:15px}
+.pad [data-k="0"]{grid-column:2}
+@keyframes shake{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+
+#lock{background:radial-gradient(ellipse at 50% 48%,#16465a,#0b2b40cc 46%,#061b2c00 100%)}
+
+/* Cây thông */
+#tree{pointer-events:none;display:block;padding:0}
+#tree button,#camPanel{pointer-events:auto}
+.greet{position:absolute;top:58px;left:0;right:0;text-align:center;font-family:var(--script);font-size:clamp(32px,9vw,54px);line-height:1.2;font-weight:700;color:#eac6ff;text-shadow:0 0 14px #a44dff}
+.hint{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:12px;opacity:.75;padding:0 8px}
+#next{position:absolute;left:50%;bottom:44px;translate:-50% 0;background:rgba(12,94,52,.85);font-weight:700;white-space:nowrap}
+#camPanel{position:absolute;right:10px;bottom:96px;width:128px;text-align:center;font-size:10px}
+#camPanel video{width:100%;aspect-ratio:4/3;object-fit:cover;transform:scaleX(-1);border-radius:8px}
+#camPanel button{font-size:11px;padding:6px 10px;margin-top:4px}
+#code{position:fixed;inset:0;overflow:hidden;pointer-events:none;display:flex;justify-content:space-between}
+#code pre{font:11px/1.6 Consolas,monospace;color:rgba(180,155,255,.28);width:24%;overflow:hidden;animation:up 60s linear infinite}
+#code pre+pre{animation-direction:reverse}
+@keyframes up{to{transform:translateY(-50%)}}
+
+/* Thiệp & lá thư */
+.card{width:min(560px,100%);max-height:100%;overflow:auto;text-align:center;padding:clamp(24px,6vw,46px);border-radius:24px;font-family:var(--serif);border:1px solid rgba(255,255,255,.4);animation:pop .5s ease}
+.card.green{background:linear-gradient(145deg,#095331,#052d25)}
+.card.pink{background:linear-gradient(145deg,#e4607e,#a93457)}
+@keyframes pop{from{opacity:0;transform:scale(.85)}}
+.card h2{font-family:var(--script);font-size:clamp(30px,8vw,46px);line-height:1.3;text-wrap:balance;color:#fff0b8;margin-bottom:18px}
+.card p{font-size:clamp(17px,4.4vw,20px);line-height:1.8;white-space:pre-line;text-wrap:pretty}
+.card .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.card img{width:85px;height:85px;object-fit:contain;margin-bottom:10px}
+.envelope{font-size:70px;background:none;border:0;animation:wiggle 2s infinite}
+.envelope:hover{background:none}
+@keyframes wiggle{80%,100%{rotate:0deg}85%,95%{rotate:-9deg}90%{rotate:9deg}}
+textarea{width:100%;margin-top:14px;padding:11px;border-radius:12px;border:0;font:16px/1.6 var(--body);resize:vertical}
+.note{font-size:13px!important;opacity:.85;margin-top:10px}
+
+/* Trái tim ảnh */
+#memory{padding:0}
+.tile{position:absolute;left:50%;top:50%;border-radius:10px;border:2px solid #ffe9ef;object-fit:cover;background:#4a2540;opacity:0;transform:translate(-50%,-50%) scale(.2);transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .6s}
+#hero{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:rgba(6,13,36,.9);animation:fade .8s;text-align:center;padding:20px}
+#hero img{width:min(80vw,55vh,520px);aspect-ratio:1;object-fit:cover;border-radius:20px;border:6px solid #fff0bd}
+#hero p{font-family:var(--script);font-size:clamp(28px,8vw,40px);color:#fff0c2}
+
+/* Chế độ nhẹ: tắt mọi hiệu ứng CSS chạy liên tục */
+.lite #code{display:none}
+.lite .envelope{animation:none}
+@media(max-width:420px){.lock{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:10px;padding:10px}.pad{grid-template-columns:repeat(3,38px);gap:6px}.pad button{width:38px;height:38px}}
+@media(max-width:340px){.lock{grid-template-columns:1fr;width:250px}.lock>img{min-height:0;height:100px}}
+@media(max-height:520px){.greet{top:10px}.hint{display:none}#next{bottom:12px}#camPanel{bottom:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
