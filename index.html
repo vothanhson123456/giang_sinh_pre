@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gửi cậu · Christmas 25-12</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Dancing+Script:wght@700&family=Lora:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="code" hidden><pre></pre><pre></pre></div>
+<canvas id="cv"></canvas>
+
+<div class="bar" style="top:10px;left:10px">
+  <button id="musicBtn">▶ Nhạc</button>
+  <button id="liteBtn"></button>
+</div>
+
+<main class="scene" id="lock">
+  <div class="lock" id="lockBox">
+    <img id="lockPhoto" alt="Ảnh kỷ niệm">
+    <div>
+      <h2>CHRISTMAS <span>25·12</span></h2>
+      <div class="star">★</div>
+      <p>Nhập pass nha</p>
+      <div class="dots" id="dots"><i></i><i></i><i></i><i></i></div>
+      <div class="pad" id="pad"></div>
+      <p class="note">Một món quà nhỏ đang chờ bạn mở ra ✨</p>
+    </div>
+  </div>
+</main>
+
+<section class="scene" id="tree" hidden>
+  <div class="greet">Merry Christmas 🎄</div>
+  <div class="bar" style="top:10px;right:10px">
+    <button id="replay">↻</button><button id="relock">Khoá lại</button>
+  </div>
+  <div id="camPanel">
+    <video id="video" playsinline muted hidden></video>
+    <div id="camStatus"></div>
+    <button id="camBtn">📷 Bật camera</button>
+  </div>
+  <button id="next">Mở quà tiếp nè ✨</button>
+  <div class="hint">Vuốt để xoay · chụm / cuộn để zoom · nhấp đúp để phát lại</div>
+</section>
+
+<section class="scene" id="story" hidden></section>
+<section class="scene" id="memory" hidden></section>
+
+<audio id="audio" loop preload="none"></audio>
+<script src="js/main.js"></script>
+</body>
+</html>
