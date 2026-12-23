@@ -20,18 +20,18 @@ const CONFIG = {
     "Cảm ơn bà đã đọc hết lá thư của tui 💗"
   ],
   gif: "https://i.pinimg.com/originals/dc/b9/6f/dcb96f174bb3e9615a4f7d5e9e161f14.gif",
-  mainPhoto: "images/6.jpg",
+  mainPhoto: "./images/6.jpg",
   caption: "IU IU IU💚",
   photos: [
-    "images/2.jpg",
-    "images/5.jpg",
-    "images/3.jpg",
-    "images/4.jpg",
-    "images/1.jpg",
-    "images/8.jpg",
-    "images/7.jpg",
-    "images/4.jpg",
-    "images/5.jpg"
+    "./images/2.jpg",
+    "./images/5.jpg",
+    "./images/3.jpg",
+    "./images/4.jpg",
+    "./images/1.jpg",
+    "./images/8.jpg",
+    "./images/7.jpg",
+    "./images/4.jpg",
+    "./images/5.jpg"
   ]
 };
 /* ======================================================== */
