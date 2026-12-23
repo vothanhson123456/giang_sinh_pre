@@ -4,7 +4,7 @@ const CONFIG = {
   // Đặt 2 file nhạc cùng thư mục. Nếu thiếu file sẽ tự phát giai điệu Silent Night.
   musicTree: "cho_anh_chut.mp3",
   musicLetter: "p1.mp3",
-  cardTitle: "Chào idol tỉ phú tương lai",
+  cardTitle: "Hi idol tỉ phú tương lai",
   wish: "Chúc idol luôn vui vẻ, mạnh khỏe và gặp thật nhiều may mắn.\nMong mọi dự định đều thuận lợi, thành công đến thật gần và mỗi ngày đều có thêm lý do để mỉm cười.\nGiữ mãi năng lượng tích cực và tỏa sáng theo cách riêng nhé! ✨",
   letter: [
     "Hi bà,",
@@ -20,19 +20,18 @@ const CONFIG = {
     "Cảm ơn bà đã đọc hết lá thư của tui 💗"
   ],
   gif: "https://i.pinimg.com/originals/dc/b9/6f/dcb96f174bb3e9615a4f7d5e9e161f14.gif",
-  mainPhoto: "https://gpvinh.org/wp-content/uploads/2026/10/hinh-anh-cute-1.png",
-  caption: "Đỉnh chưa m💚",
+  mainPhoto: "images/6.jpg",
+  caption: "IU IU IU💚",
   photos: [
-    ...[1,9,3,20,16,18,11,12,38,35,24].map(n => `https://cdn-media.sforum.vn/storage/app/media/ve-capybara-${n}.jpg`),
-    "https://img.magnific.com/vector-mien-phi/minh-hoa-vector-phim-hoat-hinh-ma-ca-rong-dino-de-thuong-bieu-tuong-ky-nghi-dong-vat-bieu-tuong-vector-phang-biet-lap_138676-11365.jpg?semt=ais_hybrid&w=740&q=80",
-    "https://media-public.canva.com/6LEAM/MAG8_W6LEAM/1/tl.png",
-    "https://img.magnific.com/vector-cao-cap/hinh-minh-hoa-phim-hoat-hinh-vector-ve-bo-nhan-dan-rong-khung-long-dino-khai-niem-phang-biet-lap_917697-1452.jpg?semt=ais_hybrid&w=740&q=80",
-    "https://cdnv2.tgdd.vn/mwg-static/common/News/1576535/31%20%281%29.jpg",
-    "https://gpvinh.org/wp-content/uploads/2026/10/hinh-anh-cute-6.png",
-    "https://i.pinimg.com/originals/37/fc/83/37fc831ba4b6ef503e84a0f643dcc51c.jpg",
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt0RLpsA5rAfAX5HjoR3s4kJp-q2RalM8gBjV2gUvzDEAc-kaOvR2jRgo&s=10",
-    "https://4gvietnamobile.net/wp-content/uploads/2022/03/anh-avatar-cute-7.jpeg",
-    "https://gpvinh.org/wp-content/uploads/2026/10/hinh-anh-cute-5.png"
+    "images/2.jpg",
+    "images/5.jpg",
+    "images/3.jpg",
+    "images/4.jpg",
+    "images/1.jpg",
+    "images/8.jpg",
+    "images/7.jpg",
+    "images/4.jpg",
+    "images/5.jpg"
   ]
 };
 /* ======================================================== */
